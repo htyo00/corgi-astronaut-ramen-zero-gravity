@@ -1,0 +1,12 @@
+# Grader output and local test artifacts
+/output/
+output/
+entry.png
+*.tmp
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local scratch
+.DS_Store
